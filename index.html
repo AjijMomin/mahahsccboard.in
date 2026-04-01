@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maharashtra SSC Result 2026</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+        }
+        .container {
+            margin-top: 100px;
+        }
+        .card {
+            background: white;
+            color: black;
+            padding: 30px;
+            border-radius: 15px;
+            width: 350px;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        input {
+            padding: 10px;
+            width: 80%;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 10px 20px;
+            background: #2a5298;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1e3c72;
+        }
+        #result {
+            display: none;
+            font-size: 28px;
+            margin-top: 30px;
+            color: yellow;
+            animation: pop 0.8s ease;
+        }
+        @keyframes pop {
+            0% {transform: scale(0);}
+            100% {transform: scale(1);}
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h2>Maharashtra SSC Board Result 2026</h2>
+        <p>Enter your Seat Number</p>
+        <input type="text" id="seat" placeholder="Seat Number">
+        <br>
+        <button onclick="showResult()">View Result</button>
+    </div>
+
+    <div id="result">
+        🎉 APRIL FOOLS! 🎉 <br><br>
+        Results not declared yet 😜
+    </div>
+</div>
+
+<script>
+function showResult() {
+    document.querySelector(".card").style.display = "none";
+    document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
